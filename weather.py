@@ -10,7 +10,7 @@ load_dotenv()
 # Initialize FastMCP server
 mcp = FastMCP("weather")
 
-# Constants
+# Envs
 NWS_API_BASE = os.getenv("NWS_API_BASE", "https://api.weather.gov")
 USER_AGENT = os.getenv("USER_AGENT", "weather-app/1.0")
 
